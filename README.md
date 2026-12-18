@@ -2,7 +2,7 @@
 
 # 🌐 Xavier Matos — Online Portfolio
 
-### Technical Project Management Lead · Agentic AI & Data Systems · UX Architect
+### Technical Project Manager · Principal AI Solutions Architect
 
 [![Visit Live Site](https://img.shields.io/badge/Visit_Live_Site-2563EB?style=for-the-badge)](https://xaviermatos.github.io/)
 
